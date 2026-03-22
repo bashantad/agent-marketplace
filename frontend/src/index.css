@@ -1,0 +1,87 @@
+body {
+  background-color: #f8f9fa;
+}
+
+.agent-card {
+  transition: transform 0.2s, box-shadow 0.2s;
+  height: 100%;
+}
+
+.agent-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.agent-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.agent-icon-placeholder {
+  width: 64px;
+  height: 64px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.star-rating .star {
+  cursor: pointer;
+  font-size: 1.2rem;
+  color: #ddd;
+}
+
+.star-rating .star.filled {
+  color: #ffc107;
+}
+
+.star-rating .star.readonly {
+  cursor: default;
+}
+
+.star-display {
+  color: #ffc107;
+}
+
+.pricing-badge-free {
+  background-color: #28a745;
+}
+
+.pricing-badge-freemium {
+  background-color: #17a2b8;
+}
+
+.pricing-badge-paid {
+  background-color: #fd7e14;
+}
+
+.pricing-badge-subscription {
+  background-color: #6f42c1;
+}
+
+.hero-section {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 4rem 0;
+}
+
+.category-card {
+  transition: transform 0.2s;
+  cursor: pointer;
+}
+
+.category-card:hover {
+  transform: translateY(-2px);
+}
+
+.screenshot-carousel img {
+  max-height: 400px;
+  object-fit: contain;
+}
