@@ -24,6 +24,7 @@ export default function Navbar() {
             {user ? (
               <>
                 <Nav.Link as={Link} to="/agents/new">List Agent</Nav.Link>
+                <Nav.Link as={Link} to="/installed">Installed</Nav.Link>
                 <Nav.Link as={Link} to="/dashboard">Dashboard</Nav.Link>
                 <span className="navbar-text text-light me-3">
                   {user.username}

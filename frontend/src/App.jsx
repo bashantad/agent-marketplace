@@ -6,6 +6,7 @@ import MarketplacePage from './pages/MarketplacePage'
 import AgentDetailPage from './pages/AgentDetailPage'
 import AgentFormPage from './pages/AgentFormPage'
 import DashboardPage from './pages/DashboardPage'
+import InstalledAgentsPage from './pages/InstalledAgentsPage'
 import LoginPage from './pages/LoginPage'
 import SignupPage from './pages/SignupPage'
 
@@ -34,6 +35,9 @@ export default function App() {
         } />
         <Route path="/dashboard" element={
           <ProtectedRoute><DashboardPage /></ProtectedRoute>
+        } />
+        <Route path="/installed" element={
+          <ProtectedRoute><InstalledAgentsPage /></ProtectedRoute>
         } />
       </Routes>
     </>
